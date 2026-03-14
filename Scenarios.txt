@@ -1,0 +1,14 @@
+1. Automated Deployment Scripts: 
+Scripts to deploy applications to staging/production environments, handling tasks like code checkout, building artifacts, transferring files via SCP/RSYNC, and restarting services.
+
+2. System Monitoring and Health Checks: 
+Scripts that check server resources (CPU, memory, disk usage), service statuses, and send alerts via email or Slack if thresholds are exceeded.
+
+3. Backup and Restore Operations: 
+Scripts for creating compressed backups of databases, filesystems, or configurations, with scheduling via cron and automated restore procedures for disaster recovery.
+
+4. Log Rotation and Analysis: 
+Scripts to rotate log files, compress old logs, and parse logs for errors, performance metrics, or security events using tools like grep, awk, or sed.
+
+5. Infrastructure Provisioning: 
+Scripts for setting up new servers or containers, including package installations, user creation, firewall configuration, and initial service deployments.
